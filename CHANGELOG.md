@@ -1,4 +1,4 @@
-# treeppl-python : an Python package for TreePPL
+# treeppl-python: a Python package for TreePPL
 
 ## [Unreleased]
 
